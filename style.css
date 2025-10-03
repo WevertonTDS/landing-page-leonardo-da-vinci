@@ -1,0 +1,43 @@
+body {
+    font-family: sans-serif;
+}
+/*--------------------  Logo e Texto  ------------------------*/
+
+.brand {
+    width: 200px;
+}
+
+.uniasselvi {
+    font-size: 2.1rem;
+    font-weight: bold;
+    color: #767171;
+}
+
+/* ------------------ imagem e quem sou  -------------------- */
+
+
+.bio-container {
+    display: flex;
+    align-items: flex-start; /* alinha no topo */
+    gap: 20px; /* espaço entre imagem e blocos */
+}
+
+.imagem {
+    max-width: 750px; /* Usar max-width para responsividade */
+    height: auto;
+    flex-shrink: 0;
+}
+
+.blocos {
+    display: flex;
+    flex-direction: column; /* empilha os blocos verticalmente */
+    justify-content: flex-start;
+}
+
+/* ---------------------------------------------------------- */
+
+h2 {
+    margin-top:20px;
+    margin-bottom: 20px;
+}
+
